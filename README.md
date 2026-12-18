@@ -1,6 +1,5 @@
 # দৈনিক হিসাব (Dainik Hisab)
 
-![Dainik Hisab](app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp)
 
 **Smart Personal Finance, Daily Expense, Budget, Debt, Savings & Grocery Manager for Android**
 
@@ -16,11 +15,11 @@
 
 | Daily Dashboard | Smart Bazar Studio | AI Bondhu Assistant | Monthly Overview |
 | :---: | :---: | :---: | :---: |
-| ![Daily Dashboard](docs/01_dashboard.png) | ![Smart Bazar Studio](docs/screenshots/02_smart_bazar_studio.png) | ![AI Bondhu Assistant](docs/screenshots/03_ai_bondhu_agent.png) | ![Monthly Overview](docs/screenshots/04_monthly_overview.png) |
+| ![Daily Dashboard](docs/01_dashboard.png) | ![Smart Bazar Studio](docs/02_smart_bazar_studio.png) | ![AI Bondhu Assistant](docs/03_ai_bondhu_agent.png) | ![Monthly Overview](docs/04_monthly_overview.png) |
 
 | Debts & Receivables | Savings Goals | Financial Calculator Suite | Sign In & Cloud Sync |
 | :---: | :---: | :---: | :---: |
-| ![Debts & Receivables](docs/screenshots/05_debts_tracker.png) | ![Savings Goals](docs/screenshots/06_savings_goals.png) | ![Financial Calculator Suite](docs/screenshots/07_calculator_suite.png) | ![Sign In & Cloud Sync](docs/screenshots/08_sign_in.png) |
+| ![Debts & Receivables](docs/05_debts_tracker.png) | ![Savings Goals](docs/06_savings_goals.png) | ![Financial Calculator Suite](docs/07_calculator_suite.png) | ![Sign In & Cloud Sync](docs/08_sign_in.png) |
 
 ---
 
