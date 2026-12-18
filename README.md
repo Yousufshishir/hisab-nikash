@@ -16,7 +16,7 @@
 
 | Daily Dashboard | Smart Bazar Studio | AI Bondhu Assistant | Monthly Overview |
 | :---: | :---: | :---: | :---: |
-| ![Daily Dashboard](docs/screenshots/01_dashboard.png) | ![Smart Bazar Studio](docs/screenshots/02_smart_bazar_studio.png) | ![AI Bondhu Assistant](docs/screenshots/03_ai_bondhu_agent.png) | ![Monthly Overview](docs/screenshots/04_monthly_overview.png) |
+| ![Daily Dashboard](docs/01_dashboard.png) | ![Smart Bazar Studio](docs/screenshots/02_smart_bazar_studio.png) | ![AI Bondhu Assistant](docs/screenshots/03_ai_bondhu_agent.png) | ![Monthly Overview](docs/screenshots/04_monthly_overview.png) |
 
 | Debts & Receivables | Savings Goals | Financial Calculator Suite | Sign In & Cloud Sync |
 | :---: | :---: | :---: | :---: |
